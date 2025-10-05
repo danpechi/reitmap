@@ -1,0 +1,19 @@
+[project]
+name = "reitmap"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "beautifulsoup4>=4.14.2",
+    "dash>=3.2.0",
+    "folium>=0.20.0",
+    "geopandas>=1.1.1",
+    "jupyter>=1.1.1",
+    "pandas>=2.3.3",
+    "plotly>=6.3.1",
+    "pyspark>=4.0.1",
+    "python-dotenv>=1.1.1",
+    "requests>=2.32.5",
+    "sqlalchemy>=2.0.43",
+]
